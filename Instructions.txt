@@ -1,0 +1,21 @@
+Set Language: English
+Keyboard: English
+Network Configuration: Edit eth0 and edit ipv4 - set to automatic
+Continue without network
+
+Proxy address: leave blank
+Storage configuration: leave default
+
+Profile config:
+computer name format (eg thinkcentre) - tc-01
+
+install ssh server
+Internet will probably not be set up, so ingnore github ssh keys
+be patient, it'll take a while to do first boot
+
+Once inside the terminal:
+ls /etc/netplan to see network file
+sudo nano /etc/netplan/"file from above" to edit internet file
+
+use ip route show and if there's no response
+sudo ip route add default via <gateway-ip>
